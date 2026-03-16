@@ -1,0 +1,32 @@
+--- Iniciando proceso ETL de Saldos de Existencias ---
+El siguiente período a procesar (202512) es el actual o futuro. No hay nuevos datos cerrados para procesar.
+--- Proceso ETL finalizado: No hay períodos nuevos para procesar. ---
+Conexión a PostgreSQL cerrada.
+--- Iniciando proceso ETL de Saldos de Existencias ---
+Iniciando extracción de SQL Server para el período: 202512...
+Extracción completada. Se encontraron 34005 registros.
+Iniciando carga de 34005 registros en PostgreSQL...
+Error al cargar datos en PostgreSQL: inserción o actualización en la tabla «fact_saldos_existencias» viola la llave foránea «fk_marca»
+DETAIL:  La llave (id_marca)=(0148) no está presente en la tabla «dim_marca».
+
+--- Proceso ETL para el período 202512 completado. ---
+Conexión a PostgreSQL cerrada.
+--- Iniciando proceso ETL de Saldos de Existencias ---
+Iniciando extracción de SQL Server para el período: 202512...
+Extracción completada. Se encontraron 34005 registros.
+Iniciando carga de 34005 registros en PostgreSQL...
+Carga de datos en PostgreSQL completada exitosamente.
+--- Proceso ETL para el período 202512 completado. ---
+Conexión a PostgreSQL cerrada.
+--- Iniciando proceso ETL de Saldos de Existencias ---
+El siguiente período a procesar (202601) es el actual o futuro. No hay nuevos datos cerrados para procesar.
+--- Proceso ETL finalizado: No hay períodos nuevos para procesar. ---
+Conexión a PostgreSQL cerrada.
+--- Iniciando proceso ETL de Saldos de Existencias ---
+El siguiente período a procesar (202601) es el actual o futuro. No hay nuevos datos cerrados para procesar.
+--- Proceso ETL finalizado: No hay períodos nuevos para procesar. ---
+Conexión a PostgreSQL cerrada.
+--- Iniciando proceso ETL de Saldos de Existencias ---
+El siguiente período a procesar (202601) es el actual o futuro. No hay nuevos datos cerrados para procesar.
+--- Proceso ETL finalizado: No hay períodos nuevos para procesar. ---
+Conexión a PostgreSQL cerrada.
